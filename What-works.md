@@ -1,0 +1,130 @@
+# What works and what does not
+
+The state of each part of the game on this server with the 7.2.0 client. For the story and
+quests, see [story.md](Story). What changed when is in the [changelog](https://github.com/propanisen/Grasscutter/blob/main/CHANGELOG.md).
+
+| Mark | Meaning |
+| --- | --- |
+| ✅ | Works, played in the game. |
+| 🟡 | Works in part. The notes say what is missing. |
+| ❌ | Does not work. |
+| ❔ | Not tested in the game yet. The code may be there. |
+
+Only what was really checked gets ✅ or ❌. If you test something marked ❔, please open an issue
+with what you saw.
+
+Last updated: 2026-12-14.
+
+## Account and menus
+
+| | Part | Notes |
+| --- | --- | --- |
+| ✅ | Login, logging in again | |
+| ✅ | Mail, welcome mails | Every release sends its notes as a mail. |
+| ✅ | Paimon menu icons | [Icons can be hidden.](https://github.com/propanisen/Grasscutter/blob/main/docs/setup.md#hiding-paimon-menu-icons) |
+| ✅ | Feedback and community buttons | Open this server's own pages. |
+| ✅ | Reviving after death | |
+| 🟡 | Account page `/account` | See below. |
+| ❌ | Announcements board | Does not load. Release notes come by mail. |
+| ❔ | Birthday letters | |
+
+**Account page:**
+- "Register now" and "Forgot password" in the login window open it on Android, and on PC with
+  GCLauncher 0.5.1 or newer. With another launcher they open HoYoverse's pages.
+- Creating an account with it was not tried yet.
+- It is in 15 languages; native speakers have not checked the translations.
+
+## Android
+
+| | Part | Notes |
+| --- | --- | --- |
+| ✅ | Login | With the app from [Grasscutter-Android](https://github.com/propanisen/Grasscutter-Android). |
+| ✅ | Game download from the server | About 54 GB, see [android-mirror](https://github.com/propanisen/Grasscutter/blob/main/tools/android-mirror-7.2.0/README.md). |
+| ✅ | Playing | |
+
+## Story and quests
+
+| | Part | Notes |
+| --- | --- | --- |
+| 🟡 | Archon Quests | The Mondstadt Prologue is played to the end. |
+| 🟡 | Story Quests | Several finished, see [story.md](Story#played-in-the-game). |
+| 🟡 | World quests | Some finished; 345 broken ones are not offered. |
+| 🟡 | Quests without scene scripts | The broken steps are skipped, with a chat message. |
+| ❔ | Commissions | |
+| ❔ | Events | |
+
+## World and exploration
+
+| | Part | Notes |
+| --- | --- | --- |
+| ✅ | Teleport Waypoints, Statues of The Seven | |
+| ✅ | Chests | |
+| ✅ | Viewpoints | |
+| ✅ | Gliding challenges with rings | |
+| ✅ | Knights of Favonius headquarters | Can be entered; maybe not yet early in the story. |
+| 🟡 | Oculi | Collecting and offering work in Mondstadt. |
+| ❔ | Map fog, the Chasm underground map | |
+| ❔ | Phlogiston in Natlan | |
+
+**Oculi:** if a statue shows no offering, use `/gm oculus offer`. Whether the oculus counter on
+the map follows is not tested yet.
+
+## Progression
+
+| | Part | Notes |
+| --- | --- | --- |
+| ✅ | Lowering the World Level in the menu | There is no waiting time. |
+| ✅ | Reward multiplier | `rates.rewards`, see [setup.md](https://github.com/propanisen/Grasscutter/blob/main/docs/setup.md#rewards). |
+| 🟡 | Adventure Rank, World Level | The Ascension Quest domains are not tested yet. |
+| 🟡 | Achievements | Quests, regions, waypoints, chests and oculi; other kinds not checked. |
+| ✅ | Characters above level 90 | Raised to 95 and 100 in the menu. |
+| ❌ | City reputation | No levels, requests or bounties. The chat says so. |
+| ❔ | Adventurer Handbook | The domain list works, the rest is not tested. |
+| ❔ | Offerings | |
+
+## Shop and wishes
+
+| | Part | Notes |
+| --- | --- | --- |
+| ✅ | Wishes | The weekly banner rotation is not tested yet. |
+| ✅ | Shops | No real money; Genesis Crystals come by welcome mail. |
+| 🟡 | Battle Pass | See below. |
+
+**Battle Pass:**
+- Free and paid rewards can be claimed. Levels can be bought by command.
+- The daily login mission counts and gives its points.
+- A season lasts six weeks, then the pass starts over by itself (not yet seen in the game).
+- A reward plan can be chosen when the pass is unlocked.
+- Known bug: the "unlock" button stays visible although the pass is unlocked.
+- No progress yet for missions about weekly bosses, Ley Line blossoms, furniture, Realm
+  Currency, reputation, bounties and most season events.
+
+## Activities
+
+| | Part | Notes |
+| --- | --- | --- |
+| ✅ | Cooking | |
+| 🟡 | Domains | See below. |
+| 🟡 | Spiral Abyss | Floor 1, chamber 1 cleared. The rest is not tested yet. |
+| 🟡 | Miliastra Wonderland | Lobby, costumes and items; no levels, tasks or rewards. |
+| ❔ | Ley Line Outcrops | |
+| ❔ | Stygian Onslaught | |
+| 🟡 | Serenitea Pot | Choosing a realm and entering work; placing furniture is not tested yet. |
+| ❔ | Imaginarium Theater | |
+| ❔ | Fishing, crafting, forging | |
+
+**Domains:**
+- Dvalin's weekly boss domain works, with both phases and the reward.
+- 1220 of 2050 domain scenes have no scene scripts and cannot be entered; the chat says why.
+- Of the 300 Artifact, Talent and Weapon levels, 124 are not playable: 28 cannot be entered, 96
+  open but have no starter key.
+- Domains opened by a puzzle work. Most others with scripts are not tested yet.
+- The numbers are explained in
+  [dev/quest-data-gaps.md](https://github.com/propanisen/Grasscutter/blob/main/docs/dev/quest-data-gaps.md#missing-scene-scripts).
+
+## Multiplayer
+
+| | Part | Notes |
+| --- | --- | --- |
+| ❔ | Co-Op Mode, friends | |
+| ❔ | Chat | Commands work (`/` or `!` in front). `/gm help` lists them. |

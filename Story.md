@@ -1,0 +1,79 @@
+# Story progress
+
+How far the story gets on this server. Everything else is in [status.md](What-works).
+
+Last updated: 2026-12-14.
+
+<!-- GCLauncher reads the next line; keep the words "Main story works up to" and the bold name. -->
+Main story works up to: **When the Wind Dies Down**, the end of the Prologue (Mondstadt).
+
+## Played in the game
+
+Played from a new account, now at Adventure Rank 50:
+
+| Part | State |
+| --- | --- |
+| Prologue, Acts I to III | ✅ Finished, with the workarounds below. |
+| Story Quests and side quests | ✅ Ten finished, see the list below. |
+| *Caribert* (after Sumeru) | 🟡 Runs on a test account, with skipped steps. |
+| Snezhnaya Act I | 🟡 The start was tried on a test account. |
+
+Finished Story Quests and side quests: *Kaeya's Troubles*, *Kaeya's Gain*,
+*Mystery of the Arcadian Ruins*, *License to Glide*, *Glide With the Wind*, *Outrider Style*,
+*Mondstadt Glider*, *They Call Him Raptor*, *Collector of Anemo Sigils* and *In the Aftermath*.
+
+Problems found on the way and fixed are in the [changelog](https://github.com/propanisen/Grasscutter/blob/main/CHANGELOG.md). The technical
+details are in [dev/story-playtest.md](https://github.com/propanisen/Grasscutter/blob/main/docs/dev/story-playtest.md).
+
+## Known problems
+
+**Seals in Stormterror's Lair** (Prologue Act III). Bring the lights straight to the seal.
+- If you walk far away first, the lights are lost. Teleport away and back, or log in again.
+- The lights keep flying around you for a while after the seal took them.
+- The seal battle shows no timer.
+
+**Defeat Dvalin** (Prologue Act III). Climbing onto him does not work in the story fight.
+- Shoot the weak spot with a bow instead, for example with the trial Venti.
+- In his weekly boss domain, climbing works.
+
+If a quest gets stuck for you, please open an issue with its name and the step it shows.
+
+## Chapter by chapter
+
+An automatic test, the *story walk*, plays every quest step on the server. It cannot see fights
+or what the client shows, so "complete" here does not mean "tested in the game".
+
+| Chapter | Story walk |
+| --- | --- |
+| Prologue (Mondstadt) | complete |
+| Chapter I (Liyue) | complete |
+| Chapter II (Inazuma) | complete |
+| Interlude chapters | complete |
+| Chapter III (Sumeru), with *Caribert* and *Inversion of Genesis* | complete |
+| Chapter IV (Fontaine) | complete |
+| Chapter V (Natlan) | complete, many steps skipped |
+| Nod-Krai, Prelude to Act V | complete |
+| Nod-Krai Act VI | stops at step 602731 |
+| Nod-Krai Acts VII to X | not reached yet |
+| Snezhnaya, Acts I to IV | complete |
+| Story Quests of Amber, Razor, Yoimiya and Ayaka | complete |
+
+## Why some steps are skipped
+
+Newer quests need scene scripts that only exist on the official servers. Without them, people,
+enemies or whole rooms are missing.
+
+- The server skips such a step and says so in the chat. The story goes on without that part.
+- Broken world quests that nothing else depends on are not offered.
+- Domains without scripts cannot be entered.
+
+## More detail
+
+| Page | Content |
+| --- | --- |
+| [Unplayable quests](Unplayable-quests) | Every skipped step, quest and domain, with the reason. |
+| [Story walk Archon Quests](Story-walk-Archon-Quests) | Archon Quests, step by step. |
+| [Story walk Story Quests](Story-walk-Story-Quests) | Story Quests, step by step. |
+| [Story walk world quests](Story-walk-world-quests) | World quests, step by step. |
+| [dev/story-walk.md](https://github.com/propanisen/Grasscutter/blob/main/docs/dev/story-walk.md) | How the story walk works, results by act. |
+| [dev/quest-data-gaps.md](https://github.com/propanisen/Grasscutter/blob/main/docs/dev/quest-data-gaps.md) | What is missing in the game data and how the server repairs it. |
