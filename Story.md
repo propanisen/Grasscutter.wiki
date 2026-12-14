@@ -72,9 +72,9 @@ enemies or whole rooms are missing.
 
 | Page | Content |
 | --- | --- |
-| [unplayable-quests.md](Unplayable-quests) | Every skipped step, quest and domain, with the reason. |
-| [storywalk-archon.md](Story-walk-Archon-Quests) | Archon Quests, step by step. |
-| [storywalk-story.md](Story-walk-Story-Quests) | Story Quests, step by step. |
-| [storywalk-world.md](Story-walk-world-quests) | World quests, step by step. |
+| [Unplayable quests](Unplayable-quests) | Every skipped step, quest and domain, with the reason. |
+| [Story walk Archon Quests](Story-walk-Archon-Quests) | Archon Quests, step by step. |
+| [Story walk Story Quests](Story-walk-Story-Quests) | Story Quests, step by step. |
+| [Story walk world quests](Story-walk-world-quests) | World quests, step by step. |
 | [dev/story-walk.md](https://github.com/propanisen/Grasscutter/blob/main/docs/dev/story-walk.md) | How the story walk works, results by act. |
 | [dev/quest-data-gaps.md](https://github.com/propanisen/Grasscutter/blob/main/docs/dev/quest-data-gaps.md) | What is missing in the game data and how the server repairs it. |
