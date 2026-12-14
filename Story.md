@@ -5,7 +5,7 @@ How far the story gets on this server. Everything else is in [status.md](What-wo
 Last updated: 2026-12-14.
 
 <!-- GCLauncher reads the next line; keep the words "Main story works up to" and the bold name. -->
-Main story works up to: **When the Wind Dies Down**, the end of the Prologue (Mondstadt).
+Main story works up to: **Rite of Descension**, the first quest of Chapter I, Act I (Liyue).
 
 ## Played in the game
 
@@ -14,6 +14,7 @@ Played from a new account, now at Adventure Rank 50:
 | Part | State |
 | --- | --- |
 | Prologue, Acts I to III | ✅ Finished, with the workarounds below. |
+| Chapter I, Act I (Liyue) | 🟡 *Rite of Descension* finished; *An Impromptu Change of Plan* is next. |
 | Story Quests and side quests | ✅ Ten finished, see the list below. |
 | *Caribert* (after Sumeru) | 🟡 Runs on a test account, with skipped steps. |
 | Snezhnaya Act I | 🟡 The start was tried on a test account. |
@@ -71,9 +72,9 @@ enemies or whole rooms are missing.
 
 | Page | Content |
 | --- | --- |
-| [Unplayable quests](Unplayable-quests) | Every skipped step, quest and domain, with the reason. |
-| [Story walk Archon Quests](Story-walk-Archon-Quests) | Archon Quests, step by step. |
-| [Story walk Story Quests](Story-walk-Story-Quests) | Story Quests, step by step. |
-| [Story walk world quests](Story-walk-world-quests) | World quests, step by step. |
+| [unplayable-quests.md](Unplayable-quests) | Every skipped step, quest and domain, with the reason. |
+| [storywalk-archon.md](Story-walk-Archon-Quests) | Archon Quests, step by step. |
+| [storywalk-story.md](Story-walk-Story-Quests) | Story Quests, step by step. |
+| [storywalk-world.md](Story-walk-world-quests) | World quests, step by step. |
 | [dev/story-walk.md](https://github.com/propanisen/Grasscutter/blob/main/docs/dev/story-walk.md) | How the story walk works, results by act. |
 | [dev/quest-data-gaps.md](https://github.com/propanisen/Grasscutter/blob/main/docs/dev/quest-data-gaps.md) | What is missing in the game data and how the server repairs it. |
