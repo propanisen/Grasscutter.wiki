@@ -38,7 +38,7 @@ Last updated: 2026-12-15.
 
 | | Part | Notes |
 | --- | --- | --- |
-| ✅ | Login | With the app from [Grasscutter-Android](https://github.com/propanisen/Grasscutter-Android). |
+| ✅ | Login | With the app from [Grasscutter-Android](https://github.com/propanisen/Grasscutter-Android); tested with 7.3.0 on 2026-12-17. |
 | ✅ | Game download from the server | About 81 GB for 7.3, see [server-mirror](https://github.com/propanisen/Grasscutter-Android/blob/main/server-mirror/README.md). |
 | ✅ | Playing | |
 
