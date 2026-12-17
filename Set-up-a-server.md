@@ -7,7 +7,7 @@ it needs. See
 **By hand**, for example on a home server:
 
 1. Install **Java 21** and **MongoDB**, and start MongoDB.
-2. Download `grasscutter-7.2.0-<n>.zip` from the [latest release](https://github.com/propanisen/Grasscutter/releases/latest) and unpack it.
+2. Download `grasscutter-7.3.0-<n>.zip` from the [latest release](https://github.com/propanisen/Grasscutter/releases/latest) and unpack it.
 3. Put the resource pack next to the jar:
 
    ```sh
@@ -29,5 +29,19 @@ With the default address `127.0.0.1`, only the server machine itself can play.
 2. Replace the jar with the one from the new release.
 3. Update the resource pack: `git -C resources pull`.
 4. Start the server. Accounts, progress and settings are kept.
+
+## Moving from 7.2.0 to 7.3.0
+
+Your accounts and story progress carry over: the database of a 7.2.0 server works with 7.3.0.
+
+1. Tell your players: after the move, only the 7.3.0 game can connect.
+2. Stop the server and back up the database: `mongodump --db grasscutter --out backup-7.2.0`.
+   Keep a copy of the server folder too.
+3. From the new zip, copy `grasscutter-7.3.0.jar`, `start.sh` and `ServerStart.cmd` into the
+   server folder. Keep `config.json`, `resources/` and the database.
+4. Update the resource pack (`git -C resources pull`) and start the server.
+
+Step by step, with going back:
+[Moving to a new game version](https://github.com/propanisen/Grasscutter/blob/main/docs/setup.md#moving-to-a-new-game-version-720--730).
 
 The full guide, also for running it as a service: [setup.md](https://github.com/propanisen/Grasscutter/blob/main/docs/setup.md).

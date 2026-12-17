@@ -1,7 +1,7 @@
 # Play on PC
 
 You need:
-- the game files in version **7.2.0** (the folder with `GenshinImpact.exe`),
+- the game files in version **7.3.0** (the folder with `GenshinImpact.exe`),
 - the address of a server, or [your own server](Set-up-a-server).
 
 ## 1. Install the launcher

@@ -1,6 +1,6 @@
-# Grasscutter 7.2.0
+# Grasscutter 7.3.0
 
-A private server for the anime game with the emergency food, version **7.2.0**. It is made for
+A private server for the anime game with the emergency food, version **7.3.0**. It is made for
 playing the story on your own computer or home server.
 
 > [!WARNING]
@@ -28,7 +28,7 @@ playing the story on your own computer or home server.
 | **Launcher** ([GCLauncher](https://github.com/propanisen/GCLauncher)) | Starts the game on PC and connects it to the server. |
 | **Android app** ([Grasscutter-Android](https://github.com/propanisen/Grasscutter-Android)) | The same for phones. |
 
-You also need the game itself in version 7.2.0. It is not part of this project.
+You also need the game itself in version 7.3.0. It is not part of this project.
 
 ## What is different from the official game
 

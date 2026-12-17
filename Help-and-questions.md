@@ -39,7 +39,7 @@ An old `config.json` may have quests turned off, see [setup.md](https://github.c
 No. Never enter its login here. Accounts of this server are separate.
 
 **Does it work with another game version?**
-No, only with 7.2.0.
+No, only with 7.3.0. Keep a copy of your game folder (and on Android the XAPK and the game data): the official launcher updates the game, and a newer game cannot connect. Only every second or third game version is followed.
 
 **Something else is broken.**
 Open an [issue](https://github.com/propanisen/Grasscutter/issues) and say what you did and what you saw.

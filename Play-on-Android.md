@@ -4,8 +4,8 @@ The phone needs no root. You build the app once on a PC and then install it on t
 
 You need:
 - a PC with Java 17 or newer, and `adb`,
-- the official app in version **7.2.0** as an XAPK file,
-- a Grasscutter 7.2.0 server.
+- the official app in version **7.3.0** as an XAPK file,
+- a Grasscutter 7.3.0 server.
 
 In short:
 1. Download [Grasscutter-Android](https://github.com/propanisen/Grasscutter-Android).
