@@ -7,26 +7,31 @@
 
 How far the story gets on this server. Everything else is in [status.md](What-works).
 
-Last updated: 2026-12-15.
+Last updated: 2026-12-21.
 
 <!-- GCLauncher reads the next line; keep the words "Main story works up to" and the bold name. -->
-Main story works up to: **An Impromptu Change of Plan**, Chapter I, Act I (Liyue).
+Main story works up to: **The Fond Farewell**, Chapter I, Act III (Liyue).
 
 ## Played in the game
 
-Played from a new account, now at Adventure Rank 51:
+Played from a new account, now at Adventure Rank 55:
 
 | Part | State |
 | --- | --- |
 | Prologue, Acts I to III | ✅ Finished, with the workarounds below. |
-| Chapter I, Act I (Liyue) | 🟡 Up to *An Impromptu Change of Plan* finished, then *Moulder of Mountains* and *Custodian of Clouds*; *Wangshu* is open. |
-| Story Quests and side quests | ✅ Ten finished, see the list below. |
+| Chapter I, Act I (Liyue) | ✅ Finished. |
+| Chapter I, Act II (Liyue) | ✅ Finished. |
+| Chapter I, Act III (Liyue) | ✅ Finished, from *The Floating Palace* to *The Fond Farewell*, including the fight with the three Guizhong Ballistas in *Turning Point*. |
+| Story Quests and side quests | ✅ Sixteen finished, see the list below. |
 | *Caribert* (after Sumeru) | 🟡 Runs on a test account, with skipped steps. |
 | Snezhnaya Act I | 🟡 The start was tried on a test account. |
+| Nod-Krai Act VI | 🟡 On a test account up to *The Night the Moon Returns Home*, steps 602703/602704 (Columbina): entering the night version of Nasha Town works. |
 
 Finished Story Quests and side quests: *Kaeya's Troubles*, *Kaeya's Gain*,
 *Mystery of the Arcadian Ruins*, *License to Glide*, *Glide With the Wind*, *Outrider Style*,
-*Mondstadt Glider*, *They Call Him Raptor*, *Collector of Anemo Sigils* and *In the Aftermath*.
+*Mondstadt Glider*, *They Call Him Raptor*, *Collector of Anemo Sigils*, *In the Aftermath*,
+*Ministry Missions*, *The Secret of Nantianmen*, *An Ode to Yonder City*,
+*A Teapot to Call Home: Part I*, *A Teapot to Call Home: Part II* and *Idle Teapot Talk*.
 
 Problems found on the way and fixed are in the [changelog](https://github.com/propanisen/Grasscutter/blob/main/CHANGELOG.md). The technical
 details are in [dev/story-playtest.md](https://github.com/propanisen/Grasscutter/blob/main/docs/dev/story-playtest.md).
@@ -42,6 +47,9 @@ details are in [dev/story-playtest.md](https://github.com/propanisen/Grasscutter
 - Shoot the weak spot with a bow instead, for example with the trial Venti.
 - In his weekly boss domain, climbing works.
 
+**Rex Lapis' body after Liyue Act III.** It still lies on Yujing Terrace after *The Fond Farewell*.
+The game shows it by itself: no server script or scene tag places it there.
+
 If a quest gets stuck for you, please open an issue with its name and the step it shows.
 
 ## Chapter by chapter
@@ -49,6 +57,9 @@ If a quest gets stuck for you, please open an issue with its name and the step i
 An automatic test, the *story walk*, plays every quest step on the server. It cannot see fights
 or what the client shows, so "complete" here does not mean "tested in the game". "Complete" also
 counts skipped steps: the walk reaches the end, but those parts are not played.
+
+Every chapter from Mondstadt to Snezhnaya, as far as the 7.3 data goes (Snezhnaya Act VIII),
+is complete in the story walk.
 
 | Chapter | Story walk |
 | --- | --- |
@@ -60,10 +71,15 @@ counts skipped steps: the walk reaches the end, but those parts are not played.
 | Chapter IV (Fontaine) | complete |
 | Chapter V (Natlan) | complete, many steps skipped |
 | Nod-Krai, Prelude to Act V | complete |
-| Nod-Krai Act VI | stops at step 602731 |
-| Nod-Krai Acts VII to X | not reached yet |
+| Nod-Krai Acts VI to X | complete, 16 steps skipped (entering a scene, quest variables set by the client) |
 | Snezhnaya, Acts I to IV | complete |
+| Snezhnaya, Acts V to VIII (7.2 and 7.3) | complete, 23 steps skipped; start conditions derived, see below |
 | Story Quests of Amber, Razor, Yoimiya and Ayaka | complete |
+
+The 7.3 game data has no start conditions for the quest steps new in 7.2 and 7.3, and the quest
+table has no finish conditions for them either. The server takes the finish conditions from the
+per-quest files and starts each step once the steps before it in order are finished, as in the
+7.2 data. Whether the game plays them in that order is not yet tested.
 
 ## Why some steps are skipped
 
