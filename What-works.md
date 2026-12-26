@@ -13,19 +13,19 @@ quests, see [story.md](Story). What changed when is in the [changelog](https://g
 Only what was really checked gets ✅ or ❌. If you test something marked ❔, please open an issue
 with what you saw.
 
-Last updated: 2026-12-24.
+Last updated: 2026-12-26.
 
 ## Account and menus
 
 | | Part | Notes |
 | --- | --- | --- |
 | ✅ | Login, logging in again | |
-| ✅ | Mail, welcome mails | Every release sends its notes as a mail. |
+| ✅ | Mail, welcome mails | Every release sends a short mail with its highlights. |
 | ✅ | Paimon menu icons | [Icons can be hidden.](https://github.com/propanisen/Grasscutter/blob/main/docs/setup.md#hiding-paimon-menu-icons) |
 | ✅ | Feedback and community buttons | Open this server's own pages. |
 | ✅ | Reviving after death | |
 | 🟡 | Account page `/account` | See below. |
-| ❌ | Announcements board | Does not load. Release notes come by mail. |
+| ✅ | Announcements board | Shows the notes of the last releases (tested in the game with mouse and controller). |
 | ❔ | Birthday letters | |
 
 **Account page:**
@@ -47,7 +47,7 @@ Last updated: 2026-12-24.
 | | Part | Notes |
 | --- | --- | --- |
 | 🟡 | Archon Quests | The Mondstadt Prologue and Liyue Acts I to III are played to the end. On the server-side story walk, Nod-Krai Acts VI to X and Snezhnaya up to Act VIII (7.3) are complete; not yet tested in the game beyond the start of Nod-Krai Act VI. |
-| 🟡 | Story Quests | Several finished, see [story.md](Story#played-in-the-game). All 49 with a Story Key can be opened from the quest menu once their rank and quests are met; a server-side test plays each to its last step. In the game the menu and the first part of Klee's are tested. Newer ones (from about game 4.0) may show no goal at some steps. |
+| 🟡 | Story Quests | Several finished, see [story.md](Story#played-in-the-game). All 49 with a Story Key can be opened from the quest menu once their rank and quests are met; a server-side test plays each to its last step. In the game the menu, the first part of Klee's and Xiangling's are tested. Newer ones (from about game 4.0) may show no goal at some steps. |
 | 🟡 | Tribal Chronicles | All 18 acts start and can be finished in a server-side test. In the game one act is played from start to finish, and the next one started by itself; the others are not played yet. |
 | 🟡 | World quests | Some finished; 149 broken ones are not offered. |
 | 🟡 | Quests without scene scripts | The broken steps are skipped, with a chat message. |
@@ -61,7 +61,8 @@ Last updated: 2026-12-24.
 | | Part | Notes |
 | --- | --- | --- |
 | ✅ | Teleport Waypoints, Statues of The Seven | |
-| ✅ | Chests | |
+| ✅ | Chests | Also under water and in the newer regions. |
+| 🟡 | Cold and weather | Warmth and frost in Snezhnaya, Sheer Cold on Dragonspine and in its domain work. The weather follows the place from Mondstadt to Sumeru; the data has no outlines for the later regions. Snowstorms and being wet do not speed the cold up yet. |
 | ✅ | Viewpoints | |
 | ✅ | Gliding challenges with rings | |
 | ✅ | Knights of Favonius headquarters | Can be entered; maybe not yet early in the story. |
@@ -117,7 +118,7 @@ the map follows is not tested yet.
 | ✅ | Serenitea Pot | Played on 7.3: entering and leaving (over the map), building and saving outside and in the main house, companions with their Companionship EXP, Realm Currency, the Realm Depot, making and cancelling furnishings, Trust Rank up to 4 with its rewards, and changing the realm to Natlan and Nod-Krai, with building and saving there too. Not tested yet: music, visits by friends, the travelling salesman. Not working yet: Paimon as a companion, gardening. |
 | 🟡 | Hangout Events | All 19 chapters are built in. A server-side test reaches all 102 endings; in the game only the start of Kaeya's chapter is tested. After giving up in the middle, story variables from earlier talks are not sent back to the game. |
 | ❔ | Imaginarium Theater | |
-| 🟡 | Fishing, crafting, forging | Crafting at the benches in Liyue Harbor and Mondstadt is tested in the game with v7.3.0-5. Forging was tested on 7.3; fishing not yet. |
+| 🟡 | Fishing, crafting, forging | Crafting at the benches in Liyue Harbor and Mondstadt is tested in the game with v7.3.0-5. Forging was tested on 7.3. Fishing works: the world quest "Exploding Population" is played to its end on 7.3, with casting, the bite, the pull and the catch at both of its spots. The ordinary spot at Cider Lake works too, up to the catch. Not tested yet: the other ordinary spots, other baits, the fish that return after a while. |
 
 **Miliastra Wonderland (7.3):**
 - Works in the game: making the Wonderland figure (it stays after a new login), the hall with

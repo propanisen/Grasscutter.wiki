@@ -14,7 +14,7 @@ it needs. See
    git clone --depth 1 https://github.com/propanisen/Grasscutter-Resource.git resources
    ```
 
-4. Start the server once with `./start.sh` (Windows: `ServerStart.cmd`), then stop it with
+4. Start the server once with `./ServerStart.sh` (Windows: `ServerStart.cmd`), then stop it with
    `stop`. It has now written `config.json`.
 5. In `config.json`, set `server.http.accessAddress` and `server.game.accessAddress` to the
    server's address in your network, for example `192.168.1.30`.
@@ -26,9 +26,14 @@ With the default address `127.0.0.1`, only the server machine itself can play.
 ## Updating
 
 1. Stop the server.
-2. Replace the jar with the one from the new release.
-3. Update the resource pack: `git -C resources pull`.
-4. Start the server. Accounts, progress and settings are kept.
+2. Run `./ServerUpdate.sh` (Windows: `ServerUpdate.cmd`) in the server folder. It updates the
+   server and a resource pack cloned with git.
+3. Start the server. Accounts, progress and settings are kept.
+
+The server and the resource pack belong together: since v7.3.0-13 the spawns, chests and drops come
+from the pack. Replace a pack from a zip by hand at every update. Coming from v7.3.0-7 or older, get
+the update script first:
+[Updating](https://github.com/propanisen/Grasscutter/blob/main/docs/setup.md#updating).
 
 ## Moving from 7.2.0 to 7.3.0
 
@@ -37,7 +42,7 @@ Your accounts and story progress carry over: the database of a 7.2.0 server work
 1. Tell your players: after the move, only the 7.3.0 game can connect.
 2. Stop the server and back up the database: `mongodump --db grasscutter --out backup-7.2.0`.
    Keep a copy of the server folder too.
-3. From the new zip, copy `grasscutter-7.3.0.jar`, `start.sh` and `ServerStart.cmd` into the
+3. From the new zip, copy `grasscutter-7.3.0.jar`, `ServerStart.sh` and `ServerStart.cmd` into the
    server folder. Keep `config.json`, `resources/` and the database.
 4. Update the resource pack (`git -C resources pull`) and start the server.
 
